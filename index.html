@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SSC ExSD Rule Setting Demo</title>
+<link rel="icon" href="data:,">
+<style>
+  :root{
+    --brand:#ee4d2d;
+    --brand-hover:#d94325;
+    --brand-soft:#fff5f2;
+    --nav:#0f0f10;
+    --nav-2:#1a1a1c;
+    --side:#1f2329;
+    --side-2:#2a2f37;
+    --side-text:#a8b0bb;
+    --side-text-active:#fff;
+    --bg:#f5f6f8;
+    --surface:#fff;
+    --line:#e6e8ec;
+    --line-2:#eef0f3;
+    --head:#fafafb;
+    --text:#1f2329;
+    --text-2:#4e5969;
+    --text-3:#86909c;
+    --link:#1664ff;
+    --link-hover:#0e4ad6;
+    --green:#00b96b;
+    --warn:#ff7d00;
+    --danger:#f53f3f;
+    --live:#f53f3f;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    min-height:100vh;
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue","Microsoft YaHei",Arial,sans-serif;
+    font-size:13px;
+    color:var(--text);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  button,input,select,textarea{font:inherit;color:inherit}
+  .mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<template id="__bundler_thumbnail">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+    <rect width="200" height="200" fill="#fff5f2"/>
+    <rect x="60" y="60" width="80" height="80" rx="8" fill="#ee4d2d"/>
+    <text x="100" y="115" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="36" font-weight="700" fill="#fff">S</text>
+  </svg>
+</template>
+<div id="root"></div>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" crossorigin="anonymous"></script>
+<script type="text/babel" src="ssc-exsd-rule-demo.jsx?v=15"></script>
+</body>
+</html>
